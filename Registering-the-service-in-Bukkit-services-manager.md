@@ -14,6 +14,7 @@ public class SlimePlugin extends JavaPlugin {
         // Retrieve the slime korld with:
         Bukkit.getServicesManager().load(SlimeKorld.class);
     }
+}
 ```
 
 ## Warning!
