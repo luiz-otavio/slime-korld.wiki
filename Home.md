@@ -50,6 +50,7 @@ dependencies {
 If you have more snippets to include in, make a pull request!
 ## Next Steps
 Please follow those tutorials if you have any questions:
+* Registering the service in Bukkit services manager;
 * Creating a slime world;
 * Loading a slime world;
 * Storing an extra data into slime world;
