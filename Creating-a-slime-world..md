@@ -4,7 +4,7 @@ We will look for how should we make a slime world, that's simple, but you need t
 2. Compressing data from a slime world is a synchronous method, so it should be handled in a dedicated executor for not getting lag.
 
 ## Warning!
-Those steps should happen after registering the service in the services manager from Bukkit, otherwise, it'll not work.
+Those steps should happen after [registering the service in the services manager from Bukkit](https://github.com/luiz-otavio/slime-korld/wiki/Registering-the-service-in-Bukkit-services-manager), otherwise, it'll not work.
 
 ## Example
 ```java
