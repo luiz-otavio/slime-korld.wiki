@@ -52,7 +52,7 @@ If you have more snippets to include in, make a pull request!
 Please follow those tutorials if you have any questions:
 * [Registering the service in Bukkit services manager](https://github.com/luiz-otavio/slime-korld/wiki/Registering-the-service-in-Bukkit-services-manager);
 * [Creating a slime world](https://github.com/luiz-otavio/slime-korld/wiki/Creating-a-slime-world);
-* Loading a slime world;
+* [Loading a slime world](https://github.com/luiz-otavio/slime-korld/wiki/Loading-a-slime-world);
 * Storing an extra data into slime world;
 * Making a different loader strategy.
 
