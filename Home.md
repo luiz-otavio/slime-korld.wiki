@@ -25,7 +25,7 @@ repositories {
 }
 
 dependencies {
-    implementation("me.luizotavio.minecraft:slime-korld:${LATEST_VERSION}")
+    implementation("com.github.luiz-otavio:slime-korld:${LATEST_VERSION}")
 }
 ```
 
