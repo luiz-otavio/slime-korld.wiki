@@ -14,7 +14,7 @@ repositories {
 }
 
 dependencies {
-    implementation('me.luizotavio.minecraft:slime-korld:${LATEST_VERSION}'
+    implementation('com.github.luiz-otavio:slime-korld:${LATEST_VERSION}'
 }
 ```
 
@@ -40,7 +40,7 @@ dependencies {
 
 <dependencies>
     <dependency>
-        <groupId>me.luizotavio.minecraft</groupId>
+        <groupId>com.github.luiz-otavio</groupId>
         <artifactId>slime-korld</artifactId>
         <version>${LATEST_VERSION}</version>
     </dependency>
