@@ -1,12 +1,3 @@
-# Overview
-Slime Korld is a library that allows you to create Slime Worlds in a Minecraft Server.
-It introduce the right format of the slime format with extra data features and a simple API.
-
-Even it's simple, you can customize some delegates to change the way the world is generated or it's stored.
-
-# Installing
-Please, follow the snippets for your dedicated build-tool:
-
 ### Gradle
 ```groovy
 repositories {
